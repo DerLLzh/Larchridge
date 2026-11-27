@@ -55,11 +55,24 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       <!-- Brand Logo: Larchridge Advisory -->
       <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-lg gold-gradient flex items-center justify-center text-navy-950 shadow-lg group-hover:scale-105 transition-transform">
+        <div class="w-12 h-12 rounded-xl bg-navy-950 border border-amber-500/80 flex items-center justify-center shadow-lg group-hover:border-amber-400 transition-all">
           <!-- Custom Geometric Larch & Ridge SVG Emblem -->
-          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 20L9.5 9L14 16L17.5 11L21 20H3Z" />
-            <path d="M9.5 4V9" />
+          <svg class="w-11 h-11" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="goldGrad1" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FDE68A"/>
+                <stop offset="50%" stop-color="#F59E0B"/>
+                <stop offset="100%" stop-color="#B45309"/>
+              </linearGradient>
+            </defs>
+            <!-- 外部建筑感菱形山脊框 -->
+            <path d="M18 3L32 18L18 33L4 18L18 3Z" stroke="url(#goldGrad1)" stroke-width="1.6" stroke-opacity="0.45"/>
+            <!-- 左侧三层几何落叶松（Larch） -->
+            <path d="M13.5 9L8.5 15.5H11.5L7.5 21H11.5L7 26.5H13.5V9Z" fill="url(#goldGrad1)"/>
+            <!-- 右侧主山脊与上升折线（Ridge & Growth Curve） -->
+            <path d="M15.5 26.5V13.5L22.5 21L27.5 14.5V26.5H15.5Z" fill="url(#goldGrad1)" fill-opacity="0.85"/>
+            <!-- 顶部北极星/制高点光点 -->
+            <circle cx="27.5" cy="10.5" r="1.6" fill="#FDE68A"/>
           </svg>
         </div>
         <div>
